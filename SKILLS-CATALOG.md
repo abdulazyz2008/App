@@ -1,6 +1,6 @@
 # Skills catalog
 
-**198 skills** in `.claude/skills`, checked on disk: every skill has a valid `SKILL.md`, a matching name and a description, with no duplicates. Type `/name` to use one, or describe the task and Claude picks the skill.
+**165 skills** in `.claude/skills`, checked on disk: every skill has a valid `SKILL.md`, a matching name and a description, with no duplicates. Type `/name` to use one, or describe the task and Claude picks the skill.
 
 Also installed: 26 commands (23 `/gsd-*` from GSD, plus `/python-review`, `/fastapi-review`, `/test-coverage`) and 25 helper agents (22 `gsd-*`, `planner`, `python-reviewer`, `fastapi-reviewer`).
 
@@ -19,12 +19,9 @@ Also installed: 26 commands (23 `/gsd-*` from GSD, plus `/python-review`, `/fast
 | Replica pack | 11 | Reverse-engineer an app and build your own better version. |
 | Research | 1 | What people said online in the last 30 days. |
 | Writing & output style | 2 | Make text sound human, or make Claude's replies ADHD-friendly. |
-| Superpowers (coding workflow) | 15 | Careful coding habits: plan, test first, debug, verify. |
 | Engineering | 8 | Website, backend, payments, email and code-review skills. |
-| Advanced engineering | 10 | AI agents, automation, MCP servers, databases, multilingual sites. |
-| Playwright testing | 10 | Write, fix and run website tests. |
+| Advanced engineering | 8 | AI agents, automation, MCP servers, databases, multilingual sites. |
 | Browser & Python | 6 | Website automation, FastAPI and Python best practices. |
-| Self-improving memory | 6 | Save lessons so Claude remembers them across sessions. |
 
 ## Founder pack (11)
 
@@ -246,28 +243,6 @@ Make text sound human, or make Claude's replies ADHD-friendly.
 | `/humanizer` | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler. |
 | `/i-have-adhd` | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, suppress tangents, give specific time estimates, make wins visible. |
 
-## Superpowers (coding workflow) (15)
-
-Careful coding habits: plan, test first, debug, verify.
-
-| Skill | What it does |
-|---|---|
-| `/brainstorming` | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation). |
-| `/diagnosing-superpowers` | Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, "it took too long", "why is it so expensive", "what is it doing" — or wants to build a bug report for the superpowers maintainers, for… |
-| `/dispatching-parallel-agents` | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies |
-| `/executing-plans` | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available |
-| `/finishing-a-development-branch` | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
-| `/receiving-code-review` | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation |
-| `/requesting-code-review` | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
-| `/subagent-driven-development` | Use when executing implementation plans with independent tasks in the current session |
-| `/systematic-debugging` | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
-| `/test-driven-development` | Use when implementing any feature or bugfix, before writing implementation code |
-| `/using-git-worktrees` | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback |
-| `/using-superpowers` | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions |
-| `/verification-before-completion` | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always |
-| `/writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code |
-| `/writing-skills` | Use when creating new skills, editing existing skills, or verifying skills work before deployment |
-
 ## Engineering (8)
 
 Website, backend, payments, email and code-review skills.
@@ -283,7 +258,7 @@ Website, backend, payments, email and code-review skills.
 | `/senior-prompt-engineer` | Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent tool configs. |
 | `/stripe-integration-expert` | Use for any Stripe integration: subscriptions, trials, proration, checkout, usage billing, webhooks, customer portal or invoicing in Next.js, Express or Django. |
 
-## Advanced engineering (10)
+## Advanced engineering (8)
 
 AI agents, automation, MCP servers, databases, multilingual sites.
 
@@ -294,28 +269,9 @@ AI agents, automation, MCP servers, databases, multilingual sites.
 | `/browser-automation` | Automate a browser: scrape websites, fill forms, pull structured data from web pages. Use whenever the user wants to grab data from a site, fill a web form or extract a table. |
 | `/database-designer` | Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. |
 | `/full-page-screenshot` | Use when asked for a full-page or long screenshot of a web page. Captures SPA scroll containers, lazy images and very tall pages through Chrome DevTools Protocol with no extra dependencies. |
-| `/grill-me` | Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. |
 | `/i18n-localization` | Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. |
-| `/karpathy-coder` | Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unverified goals (Karpathy's four principles). |
 | `/mcp-server-builder` | Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writing tool wrappers. |
 | `/rag-architect` | Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. |
-
-## Playwright testing (10)
-
-Write, fix and run website tests.
-
-| Skill | What it does |
-|---|---|
-| `/browserstack` | Use when running Playwright tests on BrowserStack or across a browser matrix ('browserstack', 'cross-browser', 'test on safari or firefox', 'browser compatibility'). |
-| `/coverage` | Find what is not tested: map untested pages and flows and coverage gaps. Use whenever the user asks what needs tests, about missing tests or test coverage. |
-| `/fix` | Diagnose and fix a failing or flaky Playwright test. Use whenever a test fails, passes only sometimes, breaks intermittently or needs fixing. |
-| `/generate` | Use when asked to write Playwright or e2e tests for a page, component or feature ('write tests', 'add tests for', 'e2e test'). |
-| `/migrate` | Use when moving tests from Cypress or Selenium to Playwright ('migrate tests', 'convert tests', 'replace selenium'). |
-| `/pw` | Use for any Playwright or end-to-end browser testing work: writing tests, fixing flaky ones, migrating from Cypress or Selenium, CI setup, TestRail or BrowserStack. |
-| `/pw-init` | Use when setting up Playwright in a project ('set up playwright', 'add e2e tests', 'configure playwright', 'init playwright'). |
-| `/pw-review` | Use when reviewing Playwright tests for quality ('review tests', 'audit tests', 'playwright best practices check'). |
-| `/report` | Summarize Playwright results. Use whenever the user asks how tests went, for a test report or status. |
-| `/testrail` | Use when syncing Playwright tests with TestRail ('testrail', 'sync test cases', 'push results to testrail', 'import from testrail'). |
 
 ## Browser & Python (6)
 
@@ -330,15 +286,3 @@ Website automation, FastAPI and Python best practices.
 | `/python-testing` | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirements. |
 | `/verification-loop` | Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security grep, and diff review — then produce a PASS/FAIL verification report. |
 
-## Self-improving memory (6)
-
-Save lessons so Claude remembers them across sessions.
-
-| Skill | What it does |
-|---|---|
-| `/extract` | Turn a fix or pattern that keeps coming up into a reusable skill with SKILL.md, reference docs and examples. |
-| `/memory-review` | Review what the agent has learned in auto-memory: what to promote to permanent rules, stale entries to prune, duplicates to merge. |
-| `/memory-status` | Health check of agent auto-memory: line counts, topic files, capacity, stale entries and what to prune. |
-| `/promote` | Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.md or .claude/rules/ for permanent enforcement. |
-| `/remember` | Save something important to auto-memory with a timestamp and context. Use whenever the user says remember this, note it for next time or don't forget, wants you to stop repeating a mistake across sessions, or a discovery is too important for auto-capture. |
-| `/self-improving-agent` | Curate what the agent has learned into durable project knowledge. Reviews Claude Code auto-memory (MEMORY.md and its topic files) for learnings worth keeping, promotes proven ones into CLAUDE.md or .claude/rules/, records a correction as a lesson that persists across sessions, prunes stale or… |

@@ -1,6 +1,5 @@
 """Pack the repo's .claude/skills into plugin zips to upload to a Claude account (Customize > Plugins > upload).
-Packs follow SKILLS-CATALOG.md sections. Skips skills already on the account or shipped by the plugins the
-cloud setup script installs at user scope. Usage: python3 tools/build_account_plugins.py OUT_DIR"""
+Packs follow SKILLS-CATALOG.md sections. Usage: python3 tools/build_account_plugins.py OUT_DIR"""
 import json, os, re, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKILLS = os.path.join(ROOT, '.claude', 'skills')
@@ -20,21 +19,13 @@ PACKS = {  # catalog section -> (plugin name, source repo)
     'Advanced engineering': ('engineering', 'alirezarezvani/claude-skills'),
     'Browser & Python': ('browser-python', 'vercel-labs/agent-browser, affaan-m/ECC'),
 }
-# On the account already (superpowers plugin, uploaded replica-*) or shipped by pw/self-improving-agent/karpathy-coder/grill-me.
-SKIP = set('''brainstorming diagnosing-superpowers dispatching-parallel-agents executing-plans finishing-a-development-branch
-receiving-code-review requesting-code-review subagent-driven-development systematic-debugging test-driven-development
-using-git-worktrees using-superpowers verification-before-completion writing-plans writing-skills
-replica-diff replica-entrepreneur replica-recon browserstack coverage extract fix generate grill-me karpathy-coder
-memory-review memory-status migrate promote pw-init pw-review pw remember report self-improving-agent testrail'''.split())
-
 def main(out):
     cat = open(os.path.join(ROOT, 'SKILLS-CATALOG.md'), encoding='utf-8').read()
     packs = {}
     for sec in re.split(r'^## ', cat, flags=re.M)[2:]:
         title = re.sub(r'\s*\(\d+\)$', '', sec.split('\n')[0])
-        if title not in PACKS: continue  # Superpowers, Playwright, Self-improving: fully covered elsewhere
         name, repo = PACKS[title]
-        names = [n for n in re.findall(r'^\| `/([a-z0-9-]+)`', sec, re.M) if n not in SKIP]
+        names = re.findall(r'^\| `/([a-z0-9-]+)`', sec, re.M)
         packs.setdefault(name, (repo, []))[1].extend(names)
     shutil.rmtree(out, ignore_errors=True)
     total = 0
