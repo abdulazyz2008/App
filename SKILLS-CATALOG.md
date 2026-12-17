@@ -1,6 +1,6 @@
 # Skills catalog
 
-**190 skills** in `.claude/skills`, checked on disk: every skill has a valid `SKILL.md`, a matching name and a description, with no duplicates. Type `/name` to use one, or describe the task and Claude picks the skill.
+**198 skills** in `.claude/skills`, checked on disk: every skill has a valid `SKILL.md`, a matching name and a description, with no duplicates. Type `/name` to use one, or describe the task and Claude picks the skill.
 
 Also installed: 26 commands (23 `/gsd-*` from GSD, plus `/python-review`, `/fastapi-review`, `/test-coverage`) and 25 helper agents (22 `gsd-*`, `planner`, `python-reviewer`, `fastapi-reviewer`).
 
@@ -11,11 +11,11 @@ Also installed: 26 commands (23 `/gsd-*` from GSD, plus `/python-review`, `/fast
 | Founder pack | 11 | Test, plan and launch a business idea end to end. |
 | Whale pack | 11 | Find customers and get them to pay before you build. |
 | Marketing (Corey Haines) | 41 | Modern marketing playbooks: CRO, ads, SEO, prospecting, offers, launches. |
-| Marketing (original pack) | 26 | Copywriting, SEO audits, content and social skills. |
+| Marketing (original pack) | 28 | Copywriting, SEO audits, content and social skills. |
 | UI/UX Pro Max (design) | 7 | Design intelligence for websites and apps: styles, palettes, fonts, components, branding. |
-| Product | 14 | PRDs, UX research, roadmaps, landing pages. |
-| Business growth | 5 | Customer success, sales engineering, proposals and contracts. |
-| Finance | 6 | Valuation, SaaS metrics, month-end close. |
+| Product | 18 | PRDs, UX research, roadmaps, landing pages. |
+| Business growth | 6 | Customer success, sales engineering, proposals and contracts. |
+| Finance | 7 | Valuation, SaaS metrics, month-end close. |
 | Replica pack | 11 | Reverse-engineer an app and build your own better version. |
 | Research | 1 | What people said online in the last 30 days. |
 | Writing & output style | 2 | Make text sound human, or make Claude's replies ADHD-friendly. |
@@ -110,7 +110,7 @@ Modern marketing playbooks: CRO, ads, SEO, prospecting, offers, launches.
 | `/social` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, or Facebook, or wants to do social listening and engagement triage. |
 | `/video` | When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. |
 
-## Marketing (original pack) (26)
+## Marketing (original pack) (28)
 
 Copywriting, SEO audits, content and social skills.
 
@@ -142,6 +142,9 @@ Copywriting, SEO audits, content and social skills.
 | `/social-media-manager` | Plan social media: strategy, content calendar, community management, follower growth. Use whenever the user asks what to post and when, or how to grow followers. |
 | `/x-twitter-growth` | Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan. |
 | `/youtube-full` | Use for any YouTube URL, video ID or @handle, or a request for transcripts, video search, channel, playlist or new-upload monitoring. |
+| `/cinematic-shot-prompting` | Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma. Compiles narrative prose into a strict 7-slot camera motion contract. |
+| `/source-audit` | Use before publishing a draft that cites links: verify that each claim is actually supported by the source it points to, link by link. Triggers include 审稿、核查信源、发布前检查、fact-check、这篇能不能发、里面说的对不对, or any review of an article, tool roundup, comparison, or review post with citations. Produces per-claim v… |
+
 ## UI/UX Pro Max (design) (7)
 
 Design intelligence for websites and apps: styles, palettes, fonts, components, branding.
@@ -156,7 +159,7 @@ Design intelligence for websites and apps: styles, palettes, fonts, components, 
 | `/ui-styling` | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. |
 | `/ui-ux-pro-max` | UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. |
 
-## Product (14)
+## Product (18)
 
 PRDs, UX research, roadmaps, landing pages.
 
@@ -176,8 +179,12 @@ PRDs, UX research, roadmaps, landing pages.
 | `/spec-to-repo` | Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a starter', 'turn this idea into code', 'bootstrap a project', 'I have requirements and need a codebase', or provides a natural-language project specification and expects a complete… |
 | `/ui-design-system` | Use when building a design system: tokens, component docs, responsive scales or developer handoff. |
 | `/ux-researcher-designer` | UX research: personas, journey maps, usability test plans, synthesis. Use whenever the user asks who their users are or why they struggle. |
+| `/agile-product-owner` | Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint. Generates stories with user_story_generator.py. |
+| `/apple-hig-expert` | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap targets. Checks it with hig_checker.py. |
+| `/code-to-prd` | Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields, routes and endpoints). Maps the code with codebase_analyzer.py and scaffolds the PRD with prd_scaffolder.py. |
+| `/research-summarizer` | Use when summarizing a research paper, article or report, comparing several sources or extracting citations into a brief. Formats with format_summary.py and pulls citations with extract_citations.py. |
 
-## Business growth (5)
+## Business growth (6)
 
 Customer success, sales engineering, proposals and contracts.
 
@@ -188,8 +195,9 @@ Customer success, sales engineering, proposals and contracts.
 | `/customer-success-manager` | Use when reviewing customer accounts for health, churn risk or expansion. Scores health with health_score_calculator.py, churn with churn_risk_analyzer.py and upsell with expansion_opportunity_scorer.py. |
 | `/revenue-operations` | Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. |
 | `/sales-engineer` | Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. |
+| `/support-ops` | Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, tickets about to breach), how many agents to schedule per hour for a phone, chat or email queue and where the roster is short (Erlang C, service level, handle time, … |
 
-## Finance (6)
+## Finance (7)
 
 Valuation, SaaS metrics, month-end close.
 
@@ -201,6 +209,7 @@ Valuation, SaaS metrics, month-end close.
 | `/passive-deal-screener` | Use when a passive investor shares a private deal (syndication, preferred equity, bridge fund, private credit) to screen as an LP. |
 | `/saas-metrics-coach` | Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing. |
 | `/stock-analysis` | Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and valuation. |
+| `/business-investment-advisor` | Use when deciding whether a capital expense is worth it (equipment, property, an acquisition, hiring, technology), or for ROI, IRR, NPV, payback, build vs buy or lease vs buy. |
 
 ## Replica pack (11)
 

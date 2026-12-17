@@ -1,9 +1,9 @@
 # My skills and plugins
 
-Generated from disk on 2026-12-17. **Where** says whether it already follows you everywhere (*Account*) or only works inside `abdulazyz2008/App` (*This repo*).
+Generated from disk on 2026-12-17. Each section says how it reaches every session and repo: an **upload pack** (a zip you add to your Claude account once), **already on your account**, or the **cloud setup script** (installed for every repo).
 
 
-## Founder pack (11) — repo-only
+## Founder pack (11) — via upload pack `founder.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -19,7 +19,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/founder-plan` | Your business planner. Compiles everything the other founder skills wrote (the board's verdict, the competitor | Jakeschincariol/founder-skill |
 | `/founder-pricing` | Finds the price buyers will actually pay. | Jakeschincariol/founder-skill |
 
-## Whale pack (11) — repo-only
+## Whale pack (11) — via upload pack `whale.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -35,7 +35,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/requirements` | Requirements. Turns what paying customers asked for into the build list. Captures each ask in their own words  | Jakeschincariol/whale-skill |
 | `/whale-hunter` | Whale Hunter. Finds the decision makers and pitches them. Looks up who signs the check, who owns the budget an | Jakeschincariol/whale-skill |
 
-## Marketing (Corey Haines) (41) — repo-only
+## Marketing (Corey Haines) (41) — via upload pack `marketing-playbooks.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -81,7 +81,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/social` | When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram,… | coreyhaines31/marketingskills |
 | `/video` | When the user wants to create, generate, or produce video content using AI tools or programmatic frameworks. | coreyhaines31/marketingskills |
 
-## Marketing (original pack) (26) — repo-only
+## Marketing (original pack) (28) — via upload pack `marketing-content.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -111,8 +111,10 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/social-media-manager` | Plan social media: strategy, content calendar, community management, follower growth. | alirezarezvani/claude-skills |
 | `/x-twitter-growth` | Use for growing on X/Twitter: tweets, threads, profile audit, competitors or posting plan. | alirezarezvani/claude-skills |
 | `/youtube-full` | Use for any YouTube URL, video ID or @handle, or a request for transcripts, video search, channel, playlist or new-up… | alirezarezvani/claude-skills |
+| `/cinematic-shot-prompting` | Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kli… | alirezarezvani/claude-skills |
+| `/source-audit` | Use before publishing a draft that cites links: verify that each claim is actually supported by the source it points … | alirezarezvani/claude-skills |
 
-## UI/UX Pro Max (design) (7) — repo-only
+## UI/UX Pro Max (design) (7) — via upload pack `uiux.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -124,7 +126,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/ui-styling` | Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS u… | nextlevelbuilder/ui-ux-pro-max-skill |
 | `/ui-ux-pro-max` | UI/UX design intelligence for web, mobile, and desktop. | nextlevelbuilder/ui-ux-pro-max-skill |
 
-## Product (14) — repo-only
+## Product (18) — via upload pack `product.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -142,8 +144,12 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/spec-to-repo` | Use when the user says 'build me an app', 'create a project from this spec', 'scaffold a new repo', 'generate a start… | alirezarezvani/claude-skills |
 | `/ui-design-system` | Use when building a design system: tokens, component docs, responsive scales or developer handoff. | alirezarezvani/claude-skills |
 | `/ux-researcher-designer` | UX research: personas, journey maps, usability test plans, synthesis. | alirezarezvani/claude-skills |
+| `/agile-product-owner` | Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a… | alirezarezvani/claude-skills |
+| `/apple-hig-expert` | Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, includ… | alirezarezvani/claude-skills |
+| `/code-to-prd` | Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document page… | alirezarezvani/claude-skills |
+| `/research-summarizer` | Use when summarizing a research paper, article or report, comparing several sources or extracting citations into a br… | alirezarezvani/claude-skills |
 
-## Business growth (5) — repo-only
+## Business growth (6) — via upload pack `growth.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -152,8 +158,9 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/customer-success-manager` | Use when reviewing customer accounts for health, churn risk or expansion. | alirezarezvani/claude-skills |
 | `/revenue-operations` | Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. | alirezarezvani/claude-skills |
 | `/sales-engineer` | Use for pre-sales work: RFP coverage gaps, competitive feature matrices or planning and scoring a proof of concept. | alirezarezvani/claude-skills |
+| `/support-ops` | Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business … | alirezarezvani/claude-skills |
 
-## Finance (6) — repo-only
+## Finance (7) — via upload pack `finance.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -163,8 +170,9 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/passive-deal-screener` | Use when a passive investor shares a private deal (syndication, preferred equity, bridge fund, private credit) to scr… | alirezarezvani/claude-skills |
 | `/saas-metrics-coach` | Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their S… | alirezarezvani/claude-skills |
 | `/stock-analysis` | Analyze, research or value a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and … | alirezarezvani/claude-skills |
+| `/business-investment-advisor` | Use when deciding whether a capital expense is worth it (equipment, property, an acquisition, hiring, technology), or… | alirezarezvani/claude-skills |
 
-## Replica pack (11) — repo-only
+## Replica pack (11) — via upload pack `replica.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -174,26 +182,26 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/replica-build` | Rebuilds an app screen by screen from the recon map: app shell first, then the core flow as a vertical slice, then ev… | Jakeschincariol/replica-skill |
 | `/replica-deploy` | Ships an app clone live on the user's own domain: a preflight gate (tests green, parity must-haves done, rebrand swee… | Jakeschincariol/replica-skill |
 | `/replica-design` | Rebuilds an app's design system for a clone: colour roles, type scale, spacing, radius, shadows and every component w… | Jakeschincariol/replica-skill |
-| `/replica-diff` | Compares an app clone against the original: a feature parity score from the feature matrix (weighted by must, should,… | Jakeschincariol/replica-skill |
-| `/replica-entrepreneur` | Researches the app being cloned and reads what its real users say in public reviews (App Store, Google Play, G2, Capt… | Jakeschincariol/replica-skill |
+| `/replica-diff` *(already on account)* | Compares an app clone against the original: a feature parity score from the feature matrix (weighted by must, should,… | Jakeschincariol/replica-skill |
+| `/replica-entrepreneur` *(already on account)* | Researches the app being cloned and reads what its real users say in public reviews (App Store, Google Play, G2, Capt… | Jakeschincariol/replica-skill |
 | `/replica-launch` | Writes the launch for an app clone: the landing page built on the positioning angle, pricing set against the original… | Jakeschincariol/replica-skill |
-| `/replica-recon` | Reverse-engineers any app into a recon map: screen inventory, user flows, component list, inferred data model and a f… | Jakeschincariol/replica-skill |
+| `/replica-recon` *(already on account)* | Reverse-engineers any app into a recon map: screen inventory, user flows, component list, inferred data model and a f… | Jakeschincariol/replica-skill |
 | `/replica-test` | Clicks through every flow of an app clone and tests it for bugs: a test plan generated from the recon flows with happ… | Jakeschincariol/replica-skill |
 
-## Research (1) — repo-only
+## Research (1) — via upload pack `research.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
 | `/last30days` | Research what people actually say about any topic in the last 30 days. | mvanhorn/last30days-skill |
 
-## Writing & output style (2) — repo-only
+## Writing & output style (2) — via upload pack `writing.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
 | `/humanizer` | Rewrite AI-sounding text so it reads like the writer without changing what it says. | blader/humanizer |
 | `/i-have-adhd` | Shape output for a reader with ADHD: lead with the next action, number multi-step work, restate state across turns, s… | ayghri/i-have-adhd |
 
-## Superpowers (coding workflow) (15) — repo-only
+## Superpowers (coding workflow) (15) — via already on your account (superpowers plugin)
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -213,7 +221,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/writing-plans` | Use when you have a spec or requirements for a multi-step task, before touching code | obra/superpowers |
 | `/writing-skills` | Use when creating new skills, editing existing skills, or verifying skills work before deployment | obra/superpowers |
 
-## Engineering (8) — repo-only
+## Engineering (8) — via upload pack `engineering.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -226,7 +234,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/senior-prompt-engineer` | Improve prompts and measure LLM quality: fix inconsistent prompts, build eval sets, score RAG retrieval, check agent … | alirezarezvani/claude-skills |
 | `/stripe-integration-expert` | Use for any Stripe integration: subscriptions, trials, proration, checkout, usage billing, webhooks, customer portal … | alirezarezvani/claude-skills |
 
-## Advanced engineering (10) — repo-only
+## Advanced engineering (10) — via upload pack `engineering.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -235,13 +243,13 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/browser-automation` | Automate a browser: scrape websites, fill forms, pull structured data from web pages. | alirezarezvani/claude-skills |
 | `/database-designer` | Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. | alirezarezvani/claude-skills |
 | `/full-page-screenshot` | Use when asked for a full-page or long screenshot of a web page. | alirezarezvani/claude-skills |
-| `/grill-me` | Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of … | alirezarezvani/claude-skills |
+| `/grill-me` *(in plugin)* | Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of … | alirezarezvani/claude-skills |
 | `/i18n-localization` | Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. | alirezarezvani/claude-skills |
-| `/karpathy-coder` | Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unverified goals (Ka… | alirezarezvani/claude-skills |
+| `/karpathy-coder` *(in plugin)* | Check a diff for overbuilt code: hidden assumptions, needless abstraction, non-surgical changes, unverified goals (Ka… | alirezarezvani/claude-skills |
 | `/mcp-server-builder` | Use when exposing an API as an MCP server or scaffolding a new MCP server in Python or TypeScript, before hand-writin… | alirezarezvani/claude-skills |
 | `/rag-architect` | Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. | alirezarezvani/claude-skills |
 
-## Playwright testing (10) — repo-only
+## Playwright testing (10) — via cloud setup script (plugin `pw`)
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -256,7 +264,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/report` | Summarize Playwright results. | alirezarezvani/claude-skills |
 | `/testrail` | Use when syncing Playwright tests with TestRail ('testrail', 'sync test cases', 'push results to testrail', 'import f… | alirezarezvani/claude-skills |
 
-## Browser & Python (6) — repo-only
+## Browser & Python (6) — via upload pack `browser-python.zip`
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -267,7 +275,7 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/python-testing` | Python testing strategies using pytest, TDD methodology, fixtures, mocking, parametrization, and coverage requirement… | affaan-m/ECC |
 | `/verification-loop` | Run a six-phase verification of a Claude Code session's work — build, type check, lint, tests with coverage, security… | affaan-m/ECC |
 
-## Self-improving memory (6) — repo-only
+## Self-improving memory (6) — via cloud setup script (plugin `self-improving-agent`)
 
 | Skill | What it does | GitHub repo |
 |---|---|---|
@@ -278,20 +286,18 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `/remember` | Save something important to auto-memory with a timestamp and context. | alirezarezvani/claude-skills |
 | `/self-improving-agent` | Curate what the agent has learned into durable project knowledge. | alirezarezvani/claude-skills |
 
-## Plugins installed for this repo only (project scope)
+## Plugins from GitHub
 
-| Plugin | Version | Skills inside | GitHub repo |
-|---|---|---|---|
-| `product-skills` | 2.14.11 | 18: agile-product-owner, apple-hig-expert, code-to-prd, competitive-teardown, design-qa, experiment-designer, landing-page-generator, product-analytics … | alirezarezvani/claude-skills |
-| `marketing-skills` | 2.14.17 | 52: ab-test-setup, ad-creative, aeo, ai-decision-authority, analytics-tracking, app-store-optimization, brand-guidelines, business-name-fit … | alirezarezvani/claude-skills |
-| `business-growth-skills` | 2.14.14 | 6: business-growth-skills, contract-and-proposal-writer, customer-success-manager, revenue-operations, sales-engineer, support-ops | alirezarezvani/claude-skills |
-| `finance-skills` | 2.14.17 | 7: business-investment-advisor, finance-skills, financial-analyst, month-end-close, passive-deal-screener, saas-metrics-coach, stock-analysis | alirezarezvani/claude-skills |
-| `pw` | 2.14.6 | 10: browserstack, coverage, fix, generate, migrate, pw, pw-init, pw-review … | alirezarezvani/claude-skills |
-| `self-improving-agent` | 2.14.11 | 6: extract, memory-review, memory-status, promote, remember, self-improving-agent | alirezarezvani/claude-skills |
-| `karpathy-coder` | 2.14.9 | 1: karpathy-coder | alirezarezvani/claude-skills |
-| `grill-me` | 2.14.5 | 1: grill-me | alirezarezvani/claude-skills |
-| `ecc` (installed, **not enabled**) | 2.2.3 | 330: accessibility, agent-architecture-audit, agent-eval, agent-harness-construction, agent-introspection-debugging, agent-payment-x402, agent-runtime-gateway-smoke-test, agent-security-hardening … | affaan-m/ECC |
-| `ponytail` | 5.4.0 | 7: ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review, ponytail-task-to-pr | DietrichGebert/ponytail |
+**Scope** user = installed by the cloud setup script for every repo; project = App only.
+
+| Plugin | Version | Scope | Skills inside | GitHub repo |
+|---|---|---|---|---|
+| `pw` | 2.14.6 | project, user | 10: browserstack, coverage, fix, generate, migrate, pw, pw-init, pw-review … | alirezarezvani/claude-skills |
+| `self-improving-agent` | 2.14.11 | project, user | 6: extract, memory-review, memory-status, promote, remember, self-improving-agent | alirezarezvani/claude-skills |
+| `karpathy-coder` | 2.14.9 | project, user | 1: karpathy-coder | alirezarezvani/claude-skills |
+| `grill-me` | 2.14.5 | project, user | 1: grill-me | alirezarezvani/claude-skills |
+| `ecc` | 2.2.3 | project (installed, **off**) | 330: accessibility, agent-architecture-audit, agent-eval, agent-harness-construction, agent-introspection-debugging, agent-payment-x402, agent-runtime-gateway-smoke-test, agent-security-hardening … | affaan-m/ECC |
+| `ponytail` | 5.4.0 | project, user | 7: ponytail, ponytail-audit, ponytail-debt, ponytail-gain, ponytail-help, ponytail-review, ponytail-task-to-pr | DietrichGebert/ponytail |
 
 ## Plugins already on your Claude account (follow you everywhere)
 
@@ -336,14 +342,18 @@ Generated from disk on 2026-12-17. **Where** says whether it already follows you
 | `skill-creator` | Create new skills, modify and improve existing skills, and measure skill performance. | Anthropic |
 | `xlsx` | Use this skill any time a spreadsheet file is the primary input or output. | Anthropic |
 
-## Personal skills in ~/.claude (this cloud machine only, wiped each session)
+## Personal skills in ~/.claude (installed by the cloud setup script)
 
 | Skill | What it does | Source |
 |---|---|---|
-| `graphify` | Use for any question about a codebase, its architecture, file relationships, or project content — especially when gra… | PyPI `graphifyy` (author safishamsi) |
+| `graphify` | Use for any question about a codebase, its architecture, file relationships, or project content — especially when gra… | safishamsi/graphify |
 | `session-start-hook` | Creating and developing startup hooks for Claude Code cloud sessions. | Claude Code built-in |
 
-## Other repo-only items
+## Removed as duplicates
+
+- Plugins `product-skills`, `marketing-skills`, `business-growth-skills`, `finance-skills` (alirezarezvani/claude-skills): their skills are in the packs above. The 8 that weren't (agile-product-owner, apple-hig-expert, code-to-prd, research-summarizer, support-ops, business-investment-advisor, cinematic-shot-prompting, source-audit) were copied in. Their other marketing skills (page-cro, paid-ads, popup-cro…) duplicate the Corey Haines pack.
+
+## Other App-only items
 
 - **GSD Core 1.20.1** (`npx @opengsd/gsd-core`): 23 `/gsd-*` commands + 22 `gsd-*` agents in `.claude/commands`, `.claude/agents`, hooks in `.claude/settings.local.json`.
 - **ECC** (affaan-m/ECC): `/python-review`, `/fastapi-review`, `/test-coverage` commands; `planner`, `python-reviewer`, `fastapi-reviewer` agents.
