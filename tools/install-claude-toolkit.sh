@@ -45,6 +45,7 @@ copy_from alirezarezvani/claude-skills $E/code-reviewer $E/email-template-builde
 copy_from affaan-m/ECC skills/api-design skills/fastapi-patterns skills/python-patterns skills/python-testing \
   skills/verification-loop commands/python-review.md commands/fastapi-review.md commands/test-coverage.md \
   agents/planner.md agents/python-reviewer.md agents/fastapi-reviewer.md
+copy_from vercel-labs/skills skills/find-skills
 
 # 3. graphify: a command-line tool plus its skill
 if command -v uv >/dev/null 2>&1 || [ -x "$HOME/.local/bin/uv" ]; then

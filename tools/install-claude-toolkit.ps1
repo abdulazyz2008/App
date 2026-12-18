@@ -48,6 +48,7 @@ Copy-From "alirezarezvani/claude-skills" @("$E/code-reviewer", "$E/email-templat
 Copy-From "affaan-m/ECC" @("skills/api-design", "skills/fastapi-patterns", "skills/python-patterns", "skills/python-testing",
   "skills/verification-loop", "commands/python-review.md", "commands/fastapi-review.md", "commands/test-coverage.md",
   "agents/planner.md", "agents/python-reviewer.md", "agents/fastapi-reviewer.md")
+Copy-From "vercel-labs/skills" @("skills/find-skills")
 
 # 3. graphify: a command-line tool plus its skill
 if (Get-Command uv -ErrorAction SilentlyContinue) { Run @("uv", "tool", "install", "--upgrade", "graphifyy") }
